@@ -437,35 +437,6 @@ Text (Dark)    : #0F172A
 ---
 
 <!-- ===================================================== -->
-<!--                  GITHUB ACTIVITY                      -->
-<!-- ===================================================== -->
-
-<h2 align="center">📊 GitHub Activity</h2>
-
-<p align="center">
-  Explore my repositories, experiments, and creative work across
-  design and technology.
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0F172A&text_color=475569&icon_color=3B82F6"
-    alt="GitHub Stats"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&background=ffffff&ring=3B82F6&fire=6EE7B7&currStreakLabel=0F172A"
-    alt="GitHub Streak"
-  />
-</p>
-
-<br>
-
----
-
-<!-- ===================================================== -->
 <!--                    LET'S CONNECT                      -->
 <!-- ===================================================== -->
 
